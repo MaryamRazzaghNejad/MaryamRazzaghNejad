@@ -148,6 +148,6 @@ GitHub README rendering does not provide arbitrary JavaScript or reliable hover-
 <div align="center">
   <img src="./assets/ornaments/royal-divider.svg" width="78%" alt="Antique gold ornamental divider" />
   <p><strong><em>Learn deeply. Build with intention. Engineer responsibly.</em></strong></p>
-  <sub><a href="./SECURITY-REVIEW.md">Security and privacy notes</a></sub>
+  <!-- <sub><a href="./SECURITY-REVIEW.md">Security and privacy notes</a></sub> -->
   <sub>Thank you for visiting the Royal Cherry atelier.</sub>
 </div>
